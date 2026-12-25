@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.1] - 2026-12-25
+
+### Changed
+
+- Relicensed from `GPL-3.0-or-later` to `MPL-2.0`.
+- Publish to `https://upm.wtfgames.com.ua/`.
+- Local development files are excluded from the published package.
+
+### ci
+- Added the publish workflow, run on the GitHub release `published` event.
+
 ## [2.1.0] - 2026-06-30
 
 ### fix
