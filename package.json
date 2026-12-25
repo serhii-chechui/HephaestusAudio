@@ -1,6 +1,6 @@
 {
   "name": "com.wtfgames.hephaestus.audio",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "license": "MPL-2.0",
   "displayName": "Hephaestus Audio",
   "description": "Hephaestus Audio is a part of the Hephaestus Core framework that helps operate with audio.",
@@ -27,7 +27,7 @@
     }
   ],
   "publishConfig": {
-    "registry": "http://18.195.169.73:4873/"
+    "registry": "https://upm.wtfgames.com.ua/"
   },
   "hideInEditor": false
 }
